@@ -786,12 +786,11 @@ window.RUN_PLAN_WEEKS = [
   {
     "id": "11",
     "dates": "Dec 21–27",
-    "km": 46,
-    "kmLabel": "~46km",
+    "km": 49,
+    "kmLabel": "~49km",
     "phase": "dec-5k",
-    "template": "Sharpen",
-    "notes": "Two small quality touches, both deliberately shorter than the main build. Finish each session feeling sharp rather than depleted.",
-    "cutback": true,
+    "template": "Speed Endurance",
+    "notes": "The Dec 31 time trial is off, so there is no taper. The focus is endurance at speed, meaning longer stretches at pace with less rest. Match or slightly beat the first 3 km rep on Thursday. If your legs are still heavy from Tuesday, move that session to Friday.",
     "days": [
       {
         "t": "rest",
@@ -803,13 +802,13 @@ window.RUN_PLAN_WEEKS = [
       },
       {
         "t": "thr",
-        "s": "9 km · 3 x 6 min",
-        "l": "9 km total &mdash; 2 km easy + 3 x (6 min threshold / 90 sec easy jog) + easy to 9 km",
+        "s": "9 km · 3 x 200 m + 3 x 6 min",
+        "l": "9 km total &mdash; 2 km easy + 3 x 200 m fast + 3 x (6 min threshold / 90 sec jog or walk) + easy to 9 km. Next time, put the 200s after the threshold reps.",
         "tags": [
           "threshold"
         ],
-        "pace": "Threshold 4:40&ndash;5:00/km",
-        "strength": "Workout A &middot; 50% lower-body volume"
+        "pace": "Threshold 4:45&ndash;5:05/km",
+        "strength": "Workout A"
       },
       {
         "t": "easy",
@@ -821,14 +820,14 @@ window.RUN_PLAN_WEEKS = [
         "pace": "5:45&ndash;7:30/km, effort first"
       },
       {
-        "t": "intv",
-        "s": "8 km · 6 x 400 m",
-        "l": "8 km total &mdash; 2 km easy + drills + 6 x (400 m at controlled 5K effort / 200 m easy jog) + easy to 8 km",
+        "t": "thr",
+        "s": "10 km · 2 x 3 km",
+        "l": "10 km total &mdash; 2 km easy + drills + 2 x (3 km threshold / 3 min jog or walk) + easy to 10 km. Open the first rep at 4:58&ndash;5:03/km.",
         "tags": [
-          "5k-specific",
-          "sharpening"
+          "threshold",
+          "durability"
         ],
-        "pace": "4:05&ndash;4:30/km"
+        "pace": "4:48&ndash;5:03/km"
       },
       {
         "t": "rest",
@@ -840,8 +839,8 @@ window.RUN_PLAN_WEEKS = [
       },
       {
         "t": "lng",
-        "s": "15 km easy",
-        "l": "15 km easy",
+        "s": "16 km easy",
+        "l": "16 km easy",
         "tags": [
           "long-run",
           "easy"
@@ -857,19 +856,18 @@ window.RUN_PLAN_WEEKS = [
           "recovery"
         ],
         "pace": "5:45&ndash;7:30/km, effort first",
-        "strength": "Workout B &middot; upper body + core only"
+        "strength": "Workout B"
       }
     ]
   },
   {
     "id": "12",
     "dates": "Dec 28–Jan 3",
-    "km": 15.5,
-    "kmLabel": "~15–16km",
+    "km": 50,
+    "kmLabel": "~50km",
     "phase": "dec-5k",
-    "template": "5K Time Trial",
-    "notes": "Stay fresh, then run an evenly paced time trial. The first kilometre should feel controlled enough to protect the final two.",
-    "race": true,
+    "template": "1K Repeats + Threshold Long Run",
+    "notes": "Two sessions for endurance at speed. Tuesday holds goal pace on 90 sec recoveries, down from 2 min on Dec 12. Saturday puts continuous threshold late in the long run. If you are worn out, skip Sunday first.",
     "days": [
       {
         "t": "rest",
@@ -880,9 +878,29 @@ window.RUN_PLAN_WEEKS = [
         ]
       },
       {
+        "t": "intv",
+        "s": "10 km · 5 x 1 km",
+        "l": "10 km total &mdash; 2 km easy + drills + 5 x (1 km around goal 5K pace / 90 sec jog or walk) + easy to 10 km",
+        "tags": [
+          "5k-specific",
+          "durability"
+        ],
+        "pace": "4:27&ndash;4:35/km",
+        "strength": "Workout A &middot; reduce lower-body volume 25%"
+      },
+      {
         "t": "easy",
-        "s": "6 km + strides",
-        "l": "6 km easy + 4 x 20 sec relaxed strides with full easy recovery",
+        "s": "8 km easy",
+        "l": "8 km easy",
+        "tags": [
+          "easy"
+        ],
+        "pace": "5:45&ndash;7:30/km, effort first"
+      },
+      {
+        "t": "easy",
+        "s": "9 km + strides",
+        "l": "9 km easy + 6 x 20 sec relaxed strides with full easy recovery",
         "tags": [
           "easy",
           "strides"
@@ -898,40 +916,26 @@ window.RUN_PLAN_WEEKS = [
         ]
       },
       {
-        "t": "race",
-        "s": "5K TIME TRIAL",
-        "l": "2.5 km easy + drills + 4 strides + 5K time trial + 1.5&ndash;2 km easy cool-down",
+        "t": "qlng",
+        "s": "17 km · 6 km continuous threshold",
+        "l": "17 km total &mdash; 9 km easy + 6 km continuous threshold + 2 km easy. In heat, run the threshold by effort.",
         "tags": [
-          "race",
-          "5k-specific"
+          "long-run",
+          "threshold",
+          "durability"
         ],
-        "pace": "22:30 target &middot; 4:30/km average",
-        "priority": "A",
-        "raceNotes": "Target: 22:30, averaging 4:30/km. Warm up 2.5 km, add drills and 4 strides, then open the first kilometre around 4:30&ndash;4:45/km. Settle near target effort through 3 km and race the final 2 km. Cool down 1.5&ndash;2 km."
+        "pace": "Easy 5:45&ndash;7:30/km; threshold 4:50&ndash;5:05/km"
       },
       {
-        "t": "rest",
-        "s": "Rest",
-        "l": "Rest",
+        "t": "rec",
+        "s": "6 km recovery",
+        "l": "6 km recovery",
         "tags": [
+          "easy",
           "recovery"
-        ]
-      },
-      {
-        "t": "rest",
-        "s": "Rest",
-        "l": "Rest or easy walking",
-        "tags": [
-          "recovery"
-        ]
-      },
-      {
-        "t": "rest",
-        "s": "Rest",
-        "l": "Rest or easy walking",
-        "tags": [
-          "recovery"
-        ]
+        ],
+        "pace": "5:45&ndash;7:30/km, effort first",
+        "strength": "Workout B"
       }
     ]
   }

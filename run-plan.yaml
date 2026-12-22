@@ -215,42 +215,50 @@ blocks:
       - {type: lng, tags: [long-run, easy, steady], label_html: 19 km optional steady, pace_html: "Easy 5:45&ndash;7:30/km; optional steady 5:25&ndash;5:45/km", content_html: 19 km easy; if fresh, run only the final 20 min steady}
       - {type: rec, tags: [easy, recovery], pace_html: "5:45&ndash;7:30/km, effort first", content_html: 7 km recovery, strength_html: Workout B &middot; light lower body}
 
-    - week_html: '11↓'
+    - week_html: '11'
       dates_html: Dec 21&ndash;27
-      total_km_html: "~46km"
-      template: Sharpen
-      notes_html: Two small quality touches, both deliberately shorter than the main build. Finish each session feeling sharp rather than depleted.
+      total_km_html: "~49km"
+      template: Speed Endurance
+      notes_html: The Dec 31 time trial is off, so there is no taper. The focus is endurance at speed, meaning longer stretches at pace with less rest. Match or slightly beat the first 3 km rep on Thursday. If your legs are still heavy from Tuesday, move that session to Friday.
       days:
       - {type: rest, tags: [recovery], content_html: Rest}
       - type: thr
         tags: [threshold]
-        label_html: 9 km &middot; 3 x 6 min
-        pace_html: Threshold 4:40&ndash;5:00/km
-        content_html: 9 km total &mdash; 2 km easy + 3 x (6 min threshold / 90 sec easy jog) + easy to 9 km
-        strength_html: Workout A &middot; 50% lower-body volume
+        label_html: 9 km &middot; 3 x 200 m + 3 x 6 min
+        pace_html: Threshold 4:45&ndash;5:05/km
+        content_html: 9 km total &mdash; 2 km easy + 3 x 200 m fast + 3 x (6 min threshold / 90 sec jog or walk) + easy to 9 km. Next time, put the 200s after the threshold reps.
+        strength_html: Workout A
       - {type: easy, tags: [easy], pace_html: "5:45&ndash;7:30/km, effort first", content_html: 8 km easy}
-      - type: intv
-        tags: [5k-specific, sharpening]
-        label_html: 8 km &middot; 6 x 400 m
-        pace_html: 4:05&ndash;4:30/km
-        content_html: 8 km total &mdash; 2 km easy + drills + 6 x (400 m at controlled 5K effort / 200 m easy jog) + easy to 8 km
+      - type: thr
+        tags: [threshold, durability]
+        label_html: 10 km &middot; 2 x 3 km
+        pace_html: 4:48&ndash;5:03/km
+        content_html: 10 km total &mdash; 2 km easy + drills + 2 x (3 km threshold / 3 min jog or walk) + easy to 10 km. Open the first rep at 4:58&ndash;5:03/km.
       - {type: rest, tags: [recovery], content_html: Rest}
-      - {type: lng, tags: [long-run, easy], pace_html: "5:45&ndash;7:30/km, effort first", content_html: 15 km easy}
-      - {type: rec, tags: [easy, recovery], pace_html: "5:45&ndash;7:30/km, effort first", content_html: 6 km recovery, strength_html: Workout B &middot; upper body + core only}
+      - {type: lng, tags: [long-run, easy], pace_html: "5:45&ndash;7:30/km, effort first", content_html: 16 km easy}
+      - {type: rec, tags: [easy, recovery], pace_html: "5:45&ndash;7:30/km, effort first", content_html: 6 km recovery, strength_html: Workout B}
 
     - week_html: '12'
       dates_html: Dec 28&ndash;Jan 3
-      total_km_html: "~15&ndash;16km"
-      template: 5K Time Trial
-      notes_html: Stay fresh, then run an evenly paced time trial. The first kilometre should feel controlled enough to protect the final two.
-      race_notes_html: "Target: 22:30, averaging 4:30/km. Warm up 2.5 km, add drills and 4 strides, then open the first kilometre around 4:30&ndash;4:45/km. Settle near target effort through 3 km and race the final 2 km. Cool down 1.5&ndash;2 km."
+      total_km_html: "~50km"
+      template: 1K Repeats + Threshold Long Run
+      notes_html: Two sessions for endurance at speed. Tuesday holds goal pace on 90 sec recoveries, down from 2 min on Dec 12. Saturday puts continuous threshold late in the long run. If you are worn out, skip Sunday first.
       days:
       - {type: rest, tags: [recovery], content_html: Rest}
-      - {type: easy, tags: [easy, strides], label_html: 6 km + strides, pace_html: "Easy 5:45&ndash;7:30/km; strides relaxed-fast", content_html: 6 km easy + 4 x 20 sec relaxed strides with full easy recovery}
+      - type: intv
+        tags: [5k-specific, durability]
+        label_html: 10 km &middot; 5 x 1 km
+        pace_html: 4:27&ndash;4:35/km
+        content_html: 10 km total &mdash; 2 km easy + drills + 5 x (1 km around goal 5K pace / 90 sec jog or walk) + easy to 10 km
+        strength_html: Workout A &middot; reduce lower-body volume 25%
+      - {type: easy, tags: [easy], pace_html: "5:45&ndash;7:30/km, effort first", content_html: 8 km easy}
+      - {type: easy, tags: [easy, strides], label_html: 9 km + strides, pace_html: "Easy 5:45&ndash;7:30/km; strides relaxed-fast", content_html: 9 km easy + 6 x 20 sec relaxed strides with full easy recovery}
       - {type: rest, tags: [recovery], content_html: Rest}
-      - {type: race, tags: [race, 5k-specific], priority: A, label_html: 5K TIME TRIAL, pace_html: "22:30 target &middot; 4:30/km average", content_html: 2.5 km easy + drills + 4 strides + 5K time trial + 1.5&ndash;2 km easy cool-down}
-      - {type: rest, tags: [recovery], content_html: Rest}
-      - {type: rest, tags: [recovery], content_html: Rest or easy walking}
-      - {type: rest, tags: [recovery], content_html: Rest or easy walking}
+      - type: lng
+        tags: [long-run, threshold, durability]
+        label_html: 17 km &middot; 6 km continuous threshold
+        pace_html: "Easy 5:45&ndash;7:30/km; threshold 4:50&ndash;5:05/km"
+        content_html: 17 km total &mdash; 9 km easy + 6 km continuous threshold + 2 km easy. In heat, run the threshold by effort.
+      - {type: rec, tags: [easy, recovery], pace_html: "5:45&ndash;7:30/km, effort first", content_html: 6 km recovery, strength_html: Workout B}
   pace_guide_html: "<strong>Easy / recovery:</strong> effort-first, 5:45&ndash;7:30/km &nbsp;&middot;&nbsp; <strong>Steady:</strong> 5:25&ndash;5:45/km &nbsp;&middot;&nbsp; <strong>Threshold:</strong> 4:45&ndash;5:05/km, progressing to 4:40&ndash;5:00/km in December &nbsp;&middot;&nbsp; <strong>VO2 / 5K work:</strong> 4:05&ndash;4:45/km depending on repetition length &nbsp;&middot;&nbsp; <strong>5K target:</strong> 22:30 / 4:30 per km."
   plan_note_html: "Five runs per week with Monday and Friday rest. Two weekday quality sessions appear selectively; long runs stay easy in those weeks. AQI above 100: quality and long runs indoors. AQI above 150: all runs indoors. Pace ranges are intentionally at least 15 sec/km wide."

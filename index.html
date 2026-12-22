@@ -44,7 +44,7 @@
 <script type="text/babel" src="shared-data.jsx"></script>
 
 <script type="text/babel">
-const { WEEKS, DAY_TYPES, DAY_ABBR, TODAY_WEEK_ID, TODAY_DAY_INDEX, DAYS_TO_DEC_5K } = window;
+const { WEEKS, DAY_TYPES, DAY_ABBR, TODAY_WEEK_ID, TODAY_DAY_INDEX } = window;
 
 const TODAY_KEY = `${TODAY_WEEK_ID}-${TODAY_DAY_INDEX}`;
 const ACTIVE_WEEKS = WEEKS;
@@ -1010,7 +1010,7 @@ function DayDetailCard({ selectedKey, completed, setCompleted, onGoToToday, card
 
 function Countdowns({ compact = false }) {
   const races = [
-    { label:'DEC 5K TT', date:'Dec 31', tgt:'TARGET · 22:30', n:DAYS_TO_DEC_5K, c:'var(--intv)' },
+    { label:'5K TT', date:'Date TBD', tgt:'TARGET · 22:30', metric:'—', unit:null, c:'var(--intv)' },
   ];
 
   if (compact) {
@@ -1540,7 +1540,7 @@ function App() {
         color:'var(--muted2)',
         borderTop:'1px solid var(--border)',
       }}>
-        KM 06 · 6° SOUTH · WEEKS 1–12 · OCT 12–JAN 3 · DEC 31 5K TIME TRIAL
+        KM 06 · 6° SOUTH · WEEKS 1–12 · OCT 12–JAN 3 · 5K BUILD
       </footer>
     </div>
   );
