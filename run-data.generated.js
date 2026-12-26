@@ -786,11 +786,11 @@ window.RUN_PLAN_WEEKS = [
   {
     "id": "11",
     "dates": "Dec 21–27",
-    "km": 49,
-    "kmLabel": "~49km",
+    "km": 33,
+    "kmLabel": "~33km",
     "phase": "dec-5k",
     "template": "Speed Endurance",
-    "notes": "The Dec 31 time trial is off, so there is no taper. The focus is endurance at speed, meaning longer stretches at pace with less rest. Match or slightly beat the first 3 km rep on Thursday. If your legs are still heavy from Tuesday, move that session to Friday.",
+    "notes": "The Dec 31 time trial is off, so there is no taper. The focus is endurance at speed, meaning longer stretches at pace with less rest. Thursday's 2 x 3 km and Saturday's long run were missed, so Sunday combines them into one 16 km run. Do not add distance to make up the rest.",
     "days": [
       {
         "t": "rest",
@@ -820,14 +820,13 @@ window.RUN_PLAN_WEEKS = [
         "pace": "5:45&ndash;7:30/km, effort first"
       },
       {
-        "t": "thr",
-        "s": "10 km · 2 x 3 km",
-        "l": "10 km total &mdash; 2 km easy + drills + 2 x (3 km threshold / 3 min jog or walk) + easy to 10 km. Open the first rep at 4:58&ndash;5:03/km.",
+        "t": "rest",
+        "s": "Rest",
+        "l": "No run. Weights session.",
         "tags": [
-          "threshold",
-          "durability"
+          "recovery"
         ],
-        "pace": "4:48&ndash;5:03/km"
+        "strength": "Weights"
       },
       {
         "t": "rest",
@@ -838,25 +837,23 @@ window.RUN_PLAN_WEEKS = [
         ]
       },
       {
-        "t": "lng",
-        "s": "16 km easy",
-        "l": "16 km easy",
+        "t": "rest",
+        "s": "Rest",
+        "l": "Rest",
         "tags": [
-          "long-run",
-          "easy"
-        ],
-        "pace": "5:45&ndash;7:30/km, effort first"
+          "recovery"
+        ]
       },
       {
-        "t": "rec",
-        "s": "6 km recovery",
-        "l": "6 km recovery",
+        "t": "qlng",
+        "s": "16 km · 2 x 3 km threshold",
+        "l": "16 km total &mdash; 7 km easy + 2 x (3 km threshold / 3 min jog or walk) + easy to 16 km. Open the first rep at 5:00&ndash;5:05/km and match it on the second. If it is not controlled by the end of the first rep, run the rest easy.",
         "tags": [
-          "easy",
-          "recovery"
+          "long-run",
+          "threshold",
+          "durability"
         ],
-        "pace": "5:45&ndash;7:30/km, effort first",
-        "strength": "Workout B"
+        "pace": "Easy 5:45&ndash;7:30/km; threshold 4:50&ndash;5:05/km"
       }
     ]
   },
@@ -867,7 +864,7 @@ window.RUN_PLAN_WEEKS = [
     "kmLabel": "~50km",
     "phase": "dec-5k",
     "template": "1K Repeats + Threshold Long Run",
-    "notes": "Two sessions for endurance at speed. Tuesday holds goal pace on 90 sec recoveries, down from 2 min on Dec 12. Saturday puts continuous threshold late in the long run. If you are worn out, skip Sunday first.",
+    "notes": "Two sessions for endurance at speed. Wednesday holds goal pace on 90 sec recoveries, down from 2 min on Dec 12. Saturday puts continuous threshold late in the long run. The 1 km reps sit on Wednesday to leave two days after Sunday's threshold long run. If you are worn out, skip Sunday first.",
     "days": [
       {
         "t": "rest",
@@ -876,6 +873,15 @@ window.RUN_PLAN_WEEKS = [
         "tags": [
           "recovery"
         ]
+      },
+      {
+        "t": "easy",
+        "s": "8 km easy",
+        "l": "8 km easy",
+        "tags": [
+          "easy"
+        ],
+        "pace": "5:45&ndash;7:30/km, effort first"
       },
       {
         "t": "intv",
@@ -887,15 +893,6 @@ window.RUN_PLAN_WEEKS = [
         ],
         "pace": "4:27&ndash;4:35/km",
         "strength": "Workout A &middot; reduce lower-body volume 25%"
-      },
-      {
-        "t": "easy",
-        "s": "8 km easy",
-        "l": "8 km easy",
-        "tags": [
-          "easy"
-        ],
-        "pace": "5:45&ndash;7:30/km, effort first"
       },
       {
         "t": "easy",
